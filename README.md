@@ -3,7 +3,8 @@
 تطبيق إماراتي متكامل لطلب سطحات نقل السيارات مبني بلغة **Flutter** مع دعم كامل للغة العربية (**RTL**).
 
 ## تحميل التطبيق (Android APK)
-يمكنك تحميل نسخة **Release (`arm64-v8a` - 21.1 MB)** مباشرة من صفحة [Releases](https://github.com/zayedalamre/reco-uae-app/releases/latest).
+يمكنك تحميل نسخة **Release (`arm64-v8a` - 21.1 MB)** مباشرة من هنا:
+**[تحميل Reco-UAE.apk مباشرة](https://github.com/zayedalamre/reco-uae-app/raw/main/releases/Reco-UAE.apk)**
 
 ## المميزات والشاشات
 
